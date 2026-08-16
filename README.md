@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:004e92,100:00cb82&height=250&section=header&text=Gustavo%20Bonetto&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Desenvolvedor%20de%20Software%20%7C%20Desenvolvimento%20Web&descAlignY=65&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:004e92,100:00cb82&height=250&section=header&text=Gustavo%20Bonetto&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Software%20Developer%20%7C%20Web%20Development&descAlignY=65&descSize=20" width="100%"/>
 
 <br>
 
 # Gustavo Bonetto
 
-### Desenvolvedor de Software · Desenvolvimento Web · Resolução de Problemas
+### Software Developer · Web Development · Problem Solving
 
 <br>
 
@@ -18,129 +18,206 @@
 
 ---
 
-## 👋 Olá, eu sou o Gustavo!
+## 👋 Hello, I'm Gustavo!
 
-Sou **Desenvolvedor de Software** com formação técnica concluída em **Análise e Desenvolvimento de Sistemas pelo SENAI**, focado em transformar ideias e problemas em soluções digitais funcionais.
+I am a **Software Developer** with a technical degree in **Systems Analysis and Development from SENAI**, focused on turning ideas and problems into functional digital solutions.
 
-Minha trajetória na tecnologia começou pela curiosidade em entender como o software funciona por trás do código. Hoje, utilizo esse conhecimento para desenvolver projetos, explorar novas tecnologias e aprimorar continuamente minhas habilidades como desenvolvedor.
+My journey in technology began with a curiosity about how software works behind the code. Today, I use this knowledge to develop projects, explore new technologies, and continuously improve my skills as a developer.
 
-Tenho experiência prática com **desenvolvimento web, lógica de programação, desenvolvimento de interfaces e versionamento de código**, além de estar expandindo meus conhecimentos no ecossistema **Full Stack**.
+I have practical experience with **web development, programming logic, interface development, and code version control**, while also expanding my knowledge of the **Full Stack** ecosystem.
 
-> 💡 **Mais do que escrever código, meu objetivo é entender o problema, construir a solução e entregar software que faça sentido.**
-
----
-
-## 🧠 Minha forma de desenvolver
-
-Acredito que desenvolver software vai muito além de fazer uma aplicação funcionar.
-
-Procuro aplicar alguns princípios em tudo o que construo:
-
-- 🎯 **Resolver problemas** antes de simplesmente escrever código
-- 🧩 **Código organizado** e fácil de entender
-- 🚀 **Evolução contínua** através de projetos e desafios
-- 🔍 **Curiosidade técnica** para entender como as tecnologias funcionam
-- 🤝 **Colaboração** e trabalho em equipe
-- 📚 **Aprendizado constante** sobre desenvolvimento de software
+> 💡 **More than writing code, my goal is to understand the problem, build the solution, and deliver software that makes sense.**
 
 ---
 
-# ⚡ Tecnologias & Ferramentas
+## 🧠 My Development Approach
 
-### 🌐 Desenvolvimento Web
+I believe that software development goes far beyond making an application work.
 
-<div align="left">
+I try to apply a few principles to everything I build:
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react" />
-
-</div>
-
-### 💻 Programação
-
-<div align="left">
-
-<img src="https://skillicons.dev/icons?i=c" />
-
-</div>
-
-### 🛠️ Ferramentas & Workflow
-
-<div align="left">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-
-</div>
-
-<br>
-
-| Tecnologia | Utilização |
-|---|---|
-| ⚛️ **React** | Desenvolvimento de interfaces e aplicações web |
-| 🟨 **JavaScript** | Lógica, interatividade e aplicações web |
-| 🌐 **HTML5** | Estrutura e desenvolvimento de páginas |
-| 🎨 **CSS3** | Layout, estilização e responsividade |
-| 🔵 **C** | Algoritmos, lógica e fundamentos de programação |
-| 🔧 **Git** | Controle de versão e organização do código |
-| 🐙 **GitHub** | Versionamento, colaboração e gerenciamento de projetos |
-| 💻 **VS Code** | Principal ambiente de desenvolvimento |
+- 🎯 **Solve problems** before simply writing code
+- 🧩 **Organized code** that is easy to understand
+- 🚀 **Continuous growth** through projects and challenges
+- 🔍 **Technical curiosity** to understand how technologies work
+- 🤝 **Collaboration** and teamwork
+- 📚 **Constant learning** about software development
 
 ---
 
-# 🚀 O que eu desenvolvo
-
-Meu principal foco está no **desenvolvimento de software e aplicações web**, buscando unir uma boa experiência para o usuário com código organizado e funcional.
-
-### 🌐 Aplicações Web
-
-Desenvolvimento de interfaces modernas e responsivas utilizando **HTML, CSS, JavaScript e React**.
-
-### ⚙️ Programação e Lógica
-
-Projetos voltados para algoritmos, lógica de programação, estruturas e resolução de problemas.
-
-### 🔗 Desenvolvimento Full Stack
-
-Expansão de conhecimentos no ecossistema **Full Stack**, explorando a integração entre interfaces, APIs, bancos de dados e serviços de backend.
-
----
-
-# 🎯 Áreas de Foco
+# ⚡ Technologies & Tools
 
 <div align="center">
 
-| 🌐 Desenvolvimento Web | ⚛️ React & JavaScript | ⚙️ Engenharia de Software |
-|:---:|:---:|:---:|
-| Interfaces modernas, responsivas e funcionais | Componentes, aplicações e experiências interativas | Código organizado, boas práticas e arquitetura |
+<table>
+<tr>
+<td align="center" width="33%">
 
-| 🔗 Full Stack | 🧠 Resolução de Problemas | 🚀 Projetos Práticos |
-|:---:|:---:|:---:|
-| APIs, integração e desenvolvimento de aplicações | Lógica, algoritmos e pensamento computacional | Transformação de ideias em soluções reais |
+<h3>🌐 Web Development</h3>
+
+<img src="https://skillicons.dev/icons?i=html,css,react,vite" />
+
+</td>
+
+<td align="center" width="33%">
+
+<h3>💻 Programming</h3>
+
+<img src="https://skillicons.dev/icons?i=c,js" />
+
+</td>
+
+<td align="center" width="33%">
+
+<h3>🛠️ Tools & Workflow</h3>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postgres,figma" />
+
+</td>
+</tr>
+</table>
 
 </div>
 
 <br>
 
-> **Meu foco é transformar conhecimento em soluções.**
+<table align="center">
+<thead>
+<tr>
+<th>Technology</th>
+<th>Usage</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>⚛️ <strong>React</strong></td>
+<td>Interface and web application development</td>
+</tr>
+
+<tr>
+<td>🟨 <strong>JavaScript</strong></td>
+<td>Logic, interactivity, and web applications</td>
+</tr>
+
+<tr>
+<td>⚡ <strong>Vite</strong></td>
+<td>Fast development environment and project tooling</td>
+</tr>
+
+<tr>
+<td>🌐 <strong>HTML5</strong></td>
+<td>Page structure and development</td>
+</tr>
+
+<tr>
+<td>🎨 <strong>CSS3</strong></td>
+<td>Layout, styling, and responsiveness</td>
+</tr>
+
+<tr>
+<td>🔵 <strong>C</strong></td>
+<td>Algorithms, logic, and programming fundamentals</td>
+</tr>
+
+<tr>
+<td>🔧 <strong>Git</strong></td>
+<td>Version control and code organization</td>
+</tr>
+
+<tr>
+<td>🐙 <strong>GitHub</strong></td>
+<td>Versioning, collaboration, and project management</td>
+</tr>
+
+<tr>
+<td>💻 <strong>VS Code</strong></td>
+<td>Primary development environment</td>
+</tr>
+
+<tr>
+<td>🐘 <strong>PostgreSQL</strong></td>
+<td>Database management and data storage</td>
+</tr>
+
+<tr>
+<td>🎨 <strong>Figma</strong></td>
+<td>Website design, wireframes, and interface prototyping</td>
+</tr>
+
+<tr>
+<td>🧭 <strong>Miro</strong></td>
+<td>Visual collaboration, brainstorming, and project planning</td>
+</tr>
+
+<tr>
+<td>🖌️ <strong>Canva</strong></td>
+<td>Visual content, presentations, and graphic design</td>
+</tr>
+</tbody>
+</table>
+
+---
+
+# 🚀 What I Build
+
+My main focus is **software and web application development**, combining a good user experience with organized and functional code. I also use design and collaboration tools such as **Figma, Miro, and Canva**, as well as **PostgreSQL** for database-related projects.
+
+### 🌐 Web Applications
+
+Development of modern and responsive interfaces using **HTML, CSS, JavaScript, React, and Vite**.
+
+### ⚙️ Programming and Logic
+
+Projects focused on algorithms, programming logic, structures, and problem solving.
+
+### 🔗 Full Stack Development
+
+Expanding my knowledge of the **Full Stack** ecosystem by exploring the integration of interfaces, APIs, databases, and backend services.
+
+### 🎨 Design and Collaboration
+
+Creating website layouts and prototypes with **Figma**, organizing ideas and workflows with **Miro**, and producing visual content with **Canva**.
+
+---
+
+# 🎯 Areas of Focus
+
+<div align="center">
+
+| 🌐 Web Development | ⚛️ React & JavaScript | ⚙️ Software Engineering |
+|:---:|:---:|:---:|
+| Modern, responsive, and functional interfaces | Components, applications, and interactive experiences | Organized code, best practices, and architecture |
+
+| 🔗 Full Stack | 🧠 Problem Solving | 🚀 Practical Projects |
+|:---:|:---:|:---:|
+| APIs, integration, and application development | Logic, algorithms, and computational thinking | Turning ideas into real solutions |
+
+</div>
+
+<br>
+
+> **My focus is turning knowledge into solutions.**
 >
-> Atualmente, estou aprofundando minhas habilidades em desenvolvimento web e explorando cada vez mais o ecossistema Full Stack, sempre buscando escrever código mais limpo, construir projetos mais completos e evoluir como desenvolvedor.
+> I am currently deepening my web development skills and increasingly exploring the Full Stack ecosystem, always striving to write cleaner code, build more complete projects, and grow as a developer.
 
 ---
 
-# 📂 Projetos
+# 📂 Projects
 
 <div align="center">
 
-### Construindo na prática 🚀
+### Building through practice 🚀
 
 </div>
 
-Meus repositórios representam diferentes etapas da minha evolução como desenvolvedor.
+My repositories represent different stages of my growth as a developer.
 
-Cada projeto tem um propósito: **resolver um problema, testar uma ideia, aprender uma tecnologia ou aprimorar uma habilidade.**
+Each project has a purpose: **solving a problem, testing an idea, learning a technology, or improving a skill.**
 
 <div align="center">
 
-<a href="https://github.com/gbonettodev?tab=repositories"><img src="https://img.shields.io/badge/EXPLORAR%20MEUS%20PROJETOS-00CB82?style=for-the-badge&logo=github&logoColor=white" alt="Explorar projetos"/></a>
+<a href="https://github.com/gbonettodev?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-00CB82?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"/></a>
 
 </div>
 
@@ -150,9 +227,9 @@ Cada projeto tem um propósito: **resolver um problema, testar uma ideia, aprend
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gbonettodev&theme=tokyonight" alt="Estatísticas do GitHub"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gbonettodev&theme=tokyonight" alt="GitHub statistics"/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gbonettodev&theme=tokyonight" alt="Linguagens mais utilizadas"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gbonettodev&theme=tokyonight" alt="Most used languages"/>
 
 </div>
 
@@ -160,31 +237,31 @@ Cada projeto tem um propósito: **resolver um problema, testar uma ideia, aprend
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gbonettodev&bg_color=00000000&color=3DA9FC&line=00CB82&point=ffffff&area=true&hide_border=true" width="100%" alt="Gráfico de Atividade do GitHub"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=gbonettodev&bg_color=00000000&color=3DA9FC&line=00CB82&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub activity graph"/>
 
 </div>
 
 ---
 
-# 🎯 Objetivo Profissional
+# 🎯 Professional Goal
 
-Busco uma oportunidade na área de **Desenvolvimento de Software**, onde eu possa contribuir com projetos reais, trabalhar em equipe, enfrentar desafios técnicos e continuar evoluindo profissionalmente.
+I am seeking an opportunity in **Software Development**, where I can contribute to real-world projects, work as part of a team, face technical challenges, and continue growing professionally.
 
-Procuro ambientes que valorizem:
+I look for environments that value:
 
-**Desenvolvimento → Colaboração → Resolução → Aprendizado → Resultado**
+**Development → Collaboration → Problem Solving → Learning → Results**
 
-Quero fazer parte de equipes onde eu possa não apenas aprender, mas também **contribuir, assumir responsabilidades e gerar valor através da tecnologia**.
+I want to be part of teams where I can not only learn, but also **contribute, take on responsibilities, and create value through technology**.
 
 ---
 
-# 🤝 Vamos conversar?
+# 🤝 Let's Connect
 
 <div align="center">
 
-### Tem um projeto, oportunidade ou ideia?
+### Do you have a project, opportunity, or idea?
 
-Estou aberto a novas conexões e oportunidades na área de tecnologia.
+I am open to new connections and opportunities in technology.
 
 <br>
 
@@ -192,7 +269,7 @@ Estou aberto a novas conexões e oportunidades na área de tecnologia.
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=gbonettodev&label=Visualiza%C3%A7%C3%B5es%20do%20Perfil&color=007ec6&style=flat" alt="Visualizações do Perfil"/>
+<img src="https://komarev.com/ghpvc/?username=gbonettodev&label=Profile%20Views&color=007ec6&style=flat" alt="Profile views"/>
 
 </div>
 
@@ -200,17 +277,17 @@ Estou aberto a novas conexões e oportunidades na área de tecnologia.
 
 <div align="center">
 
-## ✝️ Um princípio que guia meu trabalho
+## ✝️ A Principle That Guides My Work
 
 <br>
 
-*“Assim, quer vocês comam, quer bebam, quer façam qualquer outra coisa, façam tudo para a glória de Deus.”*
+*“So whether you eat or drink or whatever you do, do it all for the glory of God.”*
 
-**1 Coríntios 10:31**
+**1 Corinthians 10:31**
 
 <br>
 
-### **Construir • Aprender • Evoluir**
+### **Build • Learn • Grow**
 
 </div>
 
@@ -218,6 +295,6 @@ Estou aberto a novas conexões e oportunidades na área de tecnologia.
 
 <div align="center">
 
-<sub>Desenvolvido com dedicação por <strong>Gustavo Bonetto</strong> · <a href="https://github.com/gbonettodev">@gbonettodev</a></sub>
+<sub>Built with dedication by <strong>Gustavo Bonetto</strong> · <a href="https://github.com/gbonettodev">@gbonettodev</a></sub>
 
 </div>
